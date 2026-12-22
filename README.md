@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="hi, i'm sarena. Building tiny apps.">
+<img src="assets/banner.svg" width="100%" alt="hi, i'm sarena. Turning daydreams into something real.">
 
 [![Hours listened on Musy](https://musy.olaurent.com/badges/hours.svg?user=sarena&style=compact)](https://musy.olaurent.com/profile/sarena?year=all&unit=hours)
 [![Top genres on Musy](https://musy.olaurent.com/badges/genres.svg?user=sarena&style=compact)](https://musy.olaurent.com/profile/sarena/genres)
