@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 
 const columns = 7;
 const capacity = 14;
-const nameLimit = 9;
+const nameLimit = 10;
 
 const repeat = (count, draw) => Array.from({ length: count }, (_, i) => draw(i)).join("");
 
