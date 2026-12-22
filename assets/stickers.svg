@@ -16,7 +16,7 @@
 @keyframes tail { from { transform: rotate(-7deg); } to { transform: rotate(9deg); } }
 @keyframes spin { to { transform: rotate(360deg); } }
 @keyframes nod { from { transform: rotate(-4deg); } to { transform: rotate(4deg) translateY(1px); } }
-@keyframes grow { from { transform: scale(0); } to { transform: scale(1); } }
+@keyframes grow { from { transform: scale(.75); } to { transform: scale(1); } }
 @keyframes type { 0% { stroke-dashoffset: 100; } 70%, 100% { stroke-dashoffset: 0; } }
 @keyframes beat { 0%, 50%, 100% { transform: scale(1); } 20% { transform: scale(1.14); } }
 @keyframes bubble { 0% { transform: translateY(0); opacity: 0; } 25% { opacity: .9; } 100% { transform: translateY(-20px); opacity: 0; } }
